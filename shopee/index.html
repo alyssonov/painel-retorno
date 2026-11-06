@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Voltando para o painel…</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #EEF5EF;
+           font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #16241B; padding: 16px; }
+    .card { background: #fff; border-radius: 22px; padding: 32px 28px; max-width: 420px; text-align: center;
+            box-shadow: 0 6px 24px rgba(22,36,27,.06); }
+    h1 { font-size: 20px; color: #1E3A2A; margin: 0 0 8px; }
+    p { color: #5F7366; margin: 0 0 20px; line-height: 1.45; }
+    a { display: inline-block; background: #1E3A2A; color: #fff; padding: 11px 20px; border-radius: 999px;
+        text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body data-destino="/integracoes/shopee/retorno">
+  <main class="card">
+    <h1>Conectando o Shopee…</h1>
+    <p id="mensagem">Voltando para o Painel de Agentes. Se nada acontecer em alguns segundos, clique no botão
+      (o painel precisa estar ligado neste computador).</p>
+    <a id="continuar" href="#">Voltar para o painel</a>
+  </main>
+  <script src="../redirect.js"></script>
+</body>
+</html>
