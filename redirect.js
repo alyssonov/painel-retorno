@@ -19,7 +19,7 @@
     window.location.replace(url);
   } else {
     document.getElementById("mensagem").textContent =
-      "Esta página só é usada durante a conexão das contas no Painel de Agentes.";
+      "Esta página só é usada durante a conexão das contas no Gerente do Ano.";
     link.style.display = "none";
   }
 })();

@@ -1,6 +1,6 @@
 # painel-retorno
 
-Página de repasse do login (OAuth) do **Painel de Agentes**.
+Página de repasse do login (OAuth) do **Gerente do Ano**.
 
 O Mercado Livre e a Shopee exigem uma URL de retorno pública com HTTPS. Esta
 página (GitHub Pages) recebe a volta do login e repassa os parâmetros para o
