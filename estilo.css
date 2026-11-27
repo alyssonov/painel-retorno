@@ -1,0 +1,17 @@
+/* Página de repasse do login — mesma identidade do Gerente do Ano (tema escuro). */
+:root { --bg: #0A101C; --card: #111A2B; --line: #1F2A3D; --ink: #E8EDF5; --muted: #8E9BB1; --accent: #3B82F6; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px; background: var(--bg);
+  color: var(--ink); font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 32px 28px;
+  max-width: 420px; width: 100%; text-align: center; }
+.logo { width: 64px; height: 64px; margin: 0 auto 14px; display: block; }
+h1 { font-size: 20px; margin: 0 0 8px; }
+p { color: var(--muted); margin: 0 0 20px; line-height: 1.45; font-size: 15px; }
+.spinner { width: 26px; height: 26px; margin: 0 auto 18px; border: 3px solid var(--line); border-top-color: var(--accent);
+  border-radius: 50%; animation: gira .8s linear infinite; }
+@keyframes gira { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+a { display: inline-block; background: var(--accent); color: #fff; padding: 10px 20px; border-radius: 8px;
+  text-decoration: none; font-weight: 600; }
+a:hover { filter: brightness(1.1); }

@@ -1,4 +1,4 @@
-// Página de repasse do login (OAuth) para o Painel de Agentes local.
+// Página de repasse do login (OAuth) para o Gerente do ano local.
 //
 // O Mercado Livre e a Shopee só aceitam endereços públicos com HTTPS como
 // "URL de retorno". Esta página (GitHub Pages) recebe a volta do login e
@@ -21,5 +21,7 @@
     document.getElementById("mensagem").textContent =
       "Esta página só é usada durante a conexão das contas no Gerente do Ano.";
     link.style.display = "none";
+    var spinner = document.querySelector(".spinner");
+    if (spinner) spinner.style.display = "none";
   }
 })();
